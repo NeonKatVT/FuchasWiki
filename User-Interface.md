@@ -2,7 +2,7 @@
 ## OCDraw (Low-end managed graphics)
 OCDraw allows buffered operations to wait for an event for being drawn to screen.
 
-/!\ **It isn't double-buffering!**
+**/!\ It isn't double-buffering!**
 
 It caches all the operations of a context into an internal buffer, the operations can be done (flushed) by calling drawContext(ctx). The operations are flushed in the same order they are queued.
 
