@@ -1,5 +1,5 @@
 # Libraries: User Interface
-## OCDraw
+## OCDraw (Low-end managed graphics)
 OCDraw allows buffered operations to wait for an event for being drawn to screen.
 
 /!\ **It isn't double-buffering!**
