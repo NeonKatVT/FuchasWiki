@@ -1,4 +1,4 @@
-## Boot Routine
+## Booting
 ### Booting from BIOS (init.lua)
 It defines computer.supportsOEFI to return false
 The `init.lua` file will first init by creating a `loadfile` function.
