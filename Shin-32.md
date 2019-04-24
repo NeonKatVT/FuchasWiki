@@ -23,12 +23,19 @@ Note: The I/O API should be moved where it should normally belong (Fuchas/NT/Boo
 Now this is the main API, this means the part of API that is not an "addition" to existing apis.
 ### Processes
 `shin32.newProcess(name, callback)`: Create and register a process named `name`. `callback` is the main function of the process, which is called at first loop execution, and resumed at all others (until it's killed because it's either ended or force-killed). Also return process object (not PID)
+
 `shin32.scheduler()`: Private function (unaccessible to processes) for looping and executing processes. More information in [how multitask works](https://github.com/zenith391/Fuchas/wiki/How-Multitask-Works)
+
 `shin32.getCurrentProcess()`: Returns the current process object. `nil` if no process (only case like this is in autorun.lua)
+
 `shin32.getProcess(pid)`: Get process object from PID
+
 `shin32.safeKill(proc)`: Safely kills the process, if a safe kill handler (see below) is setted, then runs it and kill process depending on return (bypass if it does). Else it calls `shin32.kill(proc)` without bypass (see below)
+
 `shin32.kill(proc, bypass)`: Unsafely kills the process. If `bypass` is `false`, then it will not kill it if it is the current process (due to undefined behavior happening in this case), else it will ALWAYS kill the process.
+
 `shin32.getActiveProcesses()`: Returns the number of active processes (equivalent to `table.getn(shin32.getProcesses())`.
+
 `shin32.getProcesses()`: Returns a table with all active processes.
 #### Safe Kill Handlers
 Safe kill handlers are functions sticked to process as field `safeKillHandler` (ex.: `process.safeKillHandler()`), they returns `true` if they "agree" with killing the process, and returns `false` if they "disagree" with killing the process.
