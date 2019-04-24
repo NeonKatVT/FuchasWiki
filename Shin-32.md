@@ -7,6 +7,7 @@ But you need to master all this magic? You need `shin32` as your magic wand? We 
 # API
 ## Table API
 `table.getn(table)`: No need to explain. Just same as #table (counts the largest non-nil index of a table and returns it)
+
 `table.maxn(table)`: Just a copy of `table.getn(table)`
 
 ## String API
@@ -15,10 +16,12 @@ But you need to master all this magic? You need `shin32` as your magic wand? We 
 ## I/O API
 Note: The I/O API should be moved where it should normally belong (Fuchas/NT/Boot/02_io.lua)
 `io.fromu16(x)`: Returns a table with 2 characters (string with one character ASCII only) which contains the unsigned little-endian 16-bit number from `x`
-`io.fromu32(x)`: Same as `io.fromu16(x)` with 32-bit unsigned numbers.
-`io.tou16(table, offset)`: Extracts the 16-bit unsigned number from `table`, from `offset` to `offset`+1
-`io.tou32(table, offset)`: Same as `io.tou16(table, offset)` with 32-bit unsigned numbers.
 
+`io.fromu32(x)`: Same as `io.fromu16(x)` with 32-bit unsigned numbers.
+
+`io.tou16(table, offset)`: Extracts the 16-bit unsigned number from `table`, from `offset` to `offset`+1
+
+`io.tou32(table, offset)`: Same as `io.tou16(table, offset)` with 32-bit unsigned numbers.
 ## Main API
 Now this is the main API, this means the part of API that is not an "addition" to existing apis.
 ### Processes
