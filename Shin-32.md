@@ -6,9 +6,9 @@ It's so important, that all the OS is founded with it in mind and that's it even
 But you need to master all this magic? You need `shin32` as your magic wand? We made the unperfect documentation for you!
 # API
 ## Table API
-`table.getn(table)`: No need to explain. Just same as #table (counts the largest non-nil index of a table and returns it)
+`table.getn(table)`: No need to explain. Just same as #table (counts the largest non-nil index of a table and returns it). The diffence is that in case the keys are not integers, `table.getn(table)` will return the number of keys.
 
-`table.maxn(table)`: Just a copy of `table.getn(table)`
+`table.maxn(table)`: Shortcut for `table.getn(table)`
 
 ## String API
 `string.split(str, separator)`: Returns a table filled with each occurences between `separator` inside `str`
