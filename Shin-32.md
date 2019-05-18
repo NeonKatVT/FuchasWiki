@@ -25,7 +25,7 @@ Note: The I/O API should be moved where it should normally belong (Fuchas/NT/Boo
 ## Main API
 Now this is the main API, this means the part of API that is not an "addition" to existing apis.
 ### Processes
-`shin32.newProcess(name, callback)`: Create and register a process named `name`. `callback` is the main function of the process, which is called at first loop execution, and resumed at all others (until it's killed because it's either ended or force-killed). Also return process object (not PID)
+`shin32.newProcess(name, callback)`: Create and register a process named `name`. `callback` is the main function of the process, which is repeatidly called internally (until it's killed because it's either ended or force-killed). Also return process object (not PID)
 
 `shin32.scheduler()`: Private function (unaccessible to processes) for looping and executing processes. More information in [how multitask works](https://github.com/zenith391/Fuchas/wiki/How-Multitask-Works)
 
