@@ -11,3 +11,8 @@ For os.setenv/os.getenv you must use shin32.
 os.tmpname is useless as the Temporary folder is in the A: drive (so not using /tmp mount)
 For os.remove/os.rename use filesystem API.
 os.execute and os.exit are unsupported.
+### String / Unicode support
+Fuchas offers new methods: `split`, `toCharArray`, `startsWith` and `endsWith`.
+
+The existing methods in OpenOS are now unicode-compliant without need of `unicode` library.
+Of course for programs NOT WANTING unicode support (which is strange :/) this feature is toggleable with `setUnicodeSupport(bool)`
