@@ -8,7 +8,7 @@ It caches all the operations of a context into an internal buffer, the operation
 
 Methods:
 - closeContext(ctx) - Close the context
-- drawContext(ctx)  - Flush the context operations
+- drawContext(ctx, keep)  - Flush the context operations, if keep, then the draw will be cached for later use. If already cached, then it will be copied to where target. If there were changes using canvas, then the cache will be changed to reflect it. The program shouldn’t take in account caching method. And caching might fail if not enough space.
 - newContext({x, y, width, height}) - Creates a new context, both x, y, width and height are optional. They are used to add bounds to context (a sort of clipping)
 - canvas(ctx) - Create a canvas for the context, used to buffer operations
 
