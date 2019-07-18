@@ -15,4 +15,4 @@ Methods:
 Canvas Methods:
 - fillRect(x, y, width, height, color) - Fill a rectangle at [x, y] with size width, height and color color
 - copy(x, y, width, height, x2, y2) - Different from GPU method, it will copy an area defined by [x, y], width and height to [x2, y2], and [x2, y2] doesn't acts as offset like in GPU method
-- drawText(x, y, text, foreground) - "Draw" text "text" at [x, y] with foreground "foreground". Background is set by the background color at [x, y] when the operation is flushed.
+- drawText(x, y, text, foreground[, background]) - "Draw" text "text" at [x, y] with foreground "foreground". Background is set by the background color at [x, y] when the operation is flushed.
