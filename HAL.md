@@ -3,7 +3,7 @@ Hardware abstraction is made by separating code in 4 layers:
 1. Kernel, direct access to components, computer, etc.
 2. Drivers, undirect access to components
 3. Security, avoid programs to use drivers that requires permission
-4. Application
+4. Application / OpenOS Emulator
 
 And of course a layer can only a access to adjacent layers.
 
