@@ -3,15 +3,15 @@
 It defines computer.supportsOEFI to return false
 The `init.lua` file will first init by creating a `loadfile` function.
 
-Then it just execute file named `Fuchas/NT/boot.lua` and stops.
-### Booting from drive (driveinit.lua)
-`driveinit.lua` will rely on the installation process for placing a proper boot code in the
-last 4096 bytes of the unmanaged disk. It will so read it, and execute the code directly.
-The code will then does.
+Then it just execute file named `Fuchas/Kernel/boot.lua` and stops.
 
-An alternate version is planned, which uses OSDI OEFI partition and act exactly like OEFI boot
+### Booting from drive (driveinit.lua); TODO
+It's actually just a file like init.lua. Except it contains a NitroFS driver to load the rest.
+This is permitted by NitroFS allowing any file on the filesystem to be the boot file (and any file to have any size).
 
-**TODO**
+An alternate version is planned, which uses OSDI OEFI partition and act exactly like OEFI boot, with some filesystems
+drivers.
+
 ### Booting from OEFI (.efi/fuchas.efi)
 The OEFI implementation will pass main to `.efi/fuchas.efi`.
 This file will create `loadfile` like `init.lua`
