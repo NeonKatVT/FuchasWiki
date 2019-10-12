@@ -1,3 +1,4 @@
+**THIS IS ONLY VALID FOR FUCHAS < 0.5.0 !!!**
 # What is it?
 `shin32` is the main library of Fuchas. That's where (most of) all the magic happens: It contains environment variables (PATH, PATHEXT, etc.), processes, IO bitwise operations, alongside some table and string API additions.
 
