@@ -1,4 +1,5 @@
 ## Component
+Note: this only apply if the component API is accessible
 Methods:
 - component.list([filter]) - Lists components with `filter` as component type. If not present, lists all components
 - component.type(address) - Returns the type of the component with address `address`
