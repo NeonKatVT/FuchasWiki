@@ -5,6 +5,7 @@ To change the configuration, Fuchas take optional arguments from the bootloader/
 `os_arguments` global on Conventional Booting.
 
 Arguments list:
+
 `--no-lua52-compat`: Enable configuration flag `NO_52_COMPAT`  
 `--no-debug`: Disable debug mode if enabled in current build  
 `--debug`: Enable debug mode, has priority over `--no-debug`  
