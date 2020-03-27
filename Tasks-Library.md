@@ -13,7 +13,7 @@ Name | Description
 ---- | -----------
 `newProcess(name, func)` | Create a process named `name`. `func` is the function the process will execute in a coroutine. This returns the [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object).
 `getCurrentProcess()` | Returns the current process object. `nil` if no process (only the case during boot)
-`getProcess(pid)` | Get a process object from PID
+`getProcess(pid)` | Get a [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object) from PID
 `safeKill(proc)` or `kill(proc)` | Safely kills the process, if a safe kill handler (see below) is set, then it runs it and kill process depending on result (bypass if it does). Else it calls `kill(proc)`.
 `unsafeKill(proc)` | Unsafely kills the process.
 `getActiveProcesses()` | Returns the number of active processes (same as `#shin32.getProcesses()`.
@@ -29,7 +29,7 @@ Returns a table with all active processes.
 
 ### Process Object
 Process Objects are tables with many editable data about the process.
-
+TODO
 
 ### Safe Kill Handlers
 Safe kill handlers are functions sticked to process as field `safeKillHandler` (ex.: `process.safeKillHandler()`), they returns `true` if they "agree" with killing the process, and returns `false` if they "disagree" with killing the process.
