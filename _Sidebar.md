@@ -3,8 +3,10 @@
   * [User OEFI Support](https://github.com/zenith391/Fuchas/wiki/OEFI-Support)
 * [Hardware Abstraction Layer](https://github.com/zenith391/Fuchas/wiki/HAL)
 * Libraries
+  * [tasks](https://github.com/zenith391/Fuchas/wiki/Tasks-Library)
   * [OCX (User Interface)](https://github.com/zenith391/Fuchas/wiki/User-Interface)
-  * [shin32](https://github.com/zenith391/Fuchas/wiki/Shin-32)
   * [component](https://github.com/zenith391/Fuchas/wiki/Component)
   * [driver](https://github.com/zenith391/Fuchas/wiki/Driver)
+  * [component](https://github.com/zenith391/Fuchas/wiki/Component)
+  * [shin32](https://github.com/zenith391/Fuchas/wiki/Shin-32) (outdated)
 * [OpenOS Differences](https://github.com/zenith391/Fuchas/wiki/OpenOS-Differences)
