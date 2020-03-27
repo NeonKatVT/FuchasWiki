@@ -20,6 +20,11 @@ Name | Description
 `getProcesses()` | Returns a table with all active processes.
 `scheduler()` | Private function (unaccessible to processes), don't bother it.
 
+### `getProcesses()`
+/!\ This method requires permission `scheduler.list`.
+
+Returns a table with all active processes.
+
 ## Processes
 
 ### Process Object
