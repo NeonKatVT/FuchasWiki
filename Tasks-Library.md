@@ -17,7 +17,7 @@ Name | Description
 `safeKill(proc)` or `kill(proc)` | Safely kills the process, if a safe kill handler (see below) is set, then it runs it and kill process depending on result (bypass if it does). Else it calls `kill(proc)`.
 `unsafeKill(proc)` | Unsafely kills the process.
 `getActiveProcesses()` | Returns the number of active processes (same as `#shin32.getProcesses()`.
-`getProcesses()` | Returns a table with all active processes.
+[`getProcesses()`](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#getprocesses) | Returns a table with all active processes.
 `scheduler()` | Private function (unaccessible to processes), don't bother it.
 
 ### `getProcesses()`
