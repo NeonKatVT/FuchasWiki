@@ -11,7 +11,7 @@ local tasks = require("tasks")
 ## Methods
 Name | Description
 ---- | -----------
-`newProcess(name, func)` | Create and register a process named `name`. `func` is the function the process will execute in a coroutine. This returns the [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object) (not PID)
+`newProcess(name, func)` | Create a process named `name`. `func` is the function the process will execute in a coroutine. This returns the [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object).
 `getCurrentProcess()` | Returns the current process object. `nil` if no process (only the case during boot)
 `getProcess(pid)` | Get a process object from PID
 `kill(proc)` | Safely kills the process, if a safe kill handler (see below) is set, then it runs it and kill process depending on result (bypass if it does). Else it calls `kill(proc)`.
