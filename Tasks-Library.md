@@ -1,6 +1,13 @@
 Tasks library is a replacement for "shin32". It has been introduced in 0.5.0
 
 Tasks library allows to create and manage processes.
+
+## Include
+Require the library with the following code:
+```lua
+local tasks = require("tasks")
+```
+
 ## Methods
 Name | Description
 ---- | -----------
