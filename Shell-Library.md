@@ -24,7 +24,7 @@ Name | Description
 `fileAutocomplete(s, sp)` | Autocompleter using filesystem
 `appendRead(s)` | Append s to the string currently being read
 `autocompleteFor(input, autocompleter)` | Compute the available autocomplete options from current input and autocompleter.
-[`read([options])`](https://github.com/zenith391/Fuchas/) | Read from terminal with optional options.
+[`read([options])`](https://github.com/zenith391/Fuchas/Shell-Library#readoptions) | Read from terminal with optional options.
 
 ### `read([options])`
 Options:  
