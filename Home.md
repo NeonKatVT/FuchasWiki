@@ -11,8 +11,8 @@ In term of startup speed, there isn't better for what all of Fuchas is capable. 
 
 ## Miscelanous
 
-It is also an OS containing a lot of libraries inside it for developer usage, which is permitted by its low base size (the OS is only 150KiB). For example, it contains liburf, a reader + writer of uncompressed URF archives
+It is also an OS containing a lot of libraries inside it for developer usage. For example, it contains liburf, a reader + writer of uncompressed URF archives
 
-**Note:** Using Lua 5.2 is a security fault as bit operations depends on "bit32" library which can be changed by a program and be used in some part of the OS to make a privilege ascension (get all permissions)
+**Note:** Using Lua 5.2 is a security fault as bit operations depends on "bit32" library which can be changed by a program and be used in some part of the OS to make a privilege ascension (get all permissions). Being that the SHA3 module require Lua 5.3, Lua 5.2 also doesn't allow to login (or create) an account protected by password.
 
 But still, even with Lua 5.2, Fuchas is more secure than most OC OSes.
