@@ -4,6 +4,7 @@
 * [Hardware Abstraction Layer](https://github.com/zenith391/Fuchas/wiki/HAL)
 * Libraries
   * [tasks](https://github.com/zenith391/Fuchas/wiki/Tasks-Library)
+  * [shell](https://github.com/zenith391/Fuchas/wiki/Shell-Library)
   * [OCX (User Interface)](https://github.com/zenith391/Fuchas/wiki/User-Interface)
   * [component](https://github.com/zenith391/Fuchas/wiki/Component)
   * [driver](https://github.com/zenith391/Fuchas/wiki/Driver)
