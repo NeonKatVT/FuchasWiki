@@ -13,22 +13,30 @@ Name | Description
 ---- | -----------
 `newProcess(name, func)` | Create a process named `name`. `func` is the function the process will execute in a coroutine. This returns the [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object).
 `getCurrentProcess()` | Returns the current process object. `nil` if no process (only the case during boot)
-`getProcess(pid)` | Get a [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object) from PID
+`getProcess(pid)` | Get the [process object](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Object) corresponding to the PID
+`getProcessMetrics(pid)` | Returns [process metrics](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#Process-Metrics) corresponding to the process pointed by the PID.
 `safeKill(proc)` or `kill(proc)` | Safely kills the process, if a safe kill handler (see below) is set, then it runs it and kill process depending on result (bypass if it does). Else it calls `kill(proc)`.
 `unsafeKill(proc)` | Unsafely kills the process.
-`getActiveProcesses()` | Returns the number of active processes (same as `#shin32.getProcesses()`.
-[`getProcesses()`](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#getprocesses) | Returns a table with all active processes.
+[`getActiveProcesses()`](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#getactiveprocesses) | Returns the number of active processes (same as `#shin32.getProcesses()`.
+[`getProcesses()`](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#getprocesses) | Returns a table with all active (alive) processes.
+[`getPIDs()`](https://github.com/zenith391/Fuchas/wiki/Tasks-Library#getprocesses) | Returns a table with the PIDs of all active (alive) processes. Contrary to `getProcesses()` it requires no permission
 `scheduler()` | Private function (unaccessible to processes), don't bother it.
 
 ### `getProcesses()`
-/!\ This method requires permission `scheduler.list`.
-
+Required permission: `scheduler.list`
 Returns a table with all active processes.
 
-## Processes
+### `getActiveProcesses()`
+/!\ This function is deprecated (planned to be removed in 0.6.1)  
+Returns the number of active processes (same as `#shin32.getProcesses()`.
 
+## Processes
 ### Process Object
 Process Objects are tables with many editable data about the process.
+TODO
+
+### Process Metrics
+Process Metrics are reduced table of Process Object, editing them doesn't have any effect on the actual process.
 TODO
 
 ### Safe Kill Handlers
