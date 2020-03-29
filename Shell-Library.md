@@ -9,7 +9,7 @@ local shell = require("shell")
 ## Methods
 Name | Description
 ---- | -----------
-`getCursor() | Return x and y position of the cursor
+`getCursor()` | Return x and y position of the cursor
 `setCursor(x, y)` | Set the x and y position of the cursor
 `clear()` | Clear the terminal and set cursor position to [1, 1]
 `getKeyboard()` | Return the keyboard address the terminal is listening from
@@ -24,7 +24,7 @@ Name | Description
 `fileAutocomplete(s, sp)` | Autocompleter using filesystem
 `appendRead(s)` | Append s to the string currently being read
 `autocompleteFor(input, autocompleter)` | Compute the available autocomplete options from current input and autocompleter.
-(`read([options])`)[https://github.com/zenith391/Fuchas/] | Read from terminal with optional options.
+[`read([options])`](https://github.com/zenith391/Fuchas/) | Read from terminal with optional options.
 
 ### `read([options])`
 Options:  
