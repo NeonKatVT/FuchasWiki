@@ -1,8 +1,7 @@
-## Configuration
+## Boot Arguments
 
 ## Arguments
-To change the configuration, Fuchas take optional arguments from the bootloader/BIOS using `...` on OEFI2.1 or
-`os_arguments` global on Conventional Booting.
+To change the configuration, Fuchas take optional arguments from the bootloader/BIOS using `...` on OEFI2.1 or the `os_arguments` global on Conventional Booting.
 
 Arguments list:
 
@@ -13,3 +12,4 @@ Arguments list:
 Booting will use `computer.getBootAddress()` to load the kernel)
 `--interface <name>`: Set the boot interface to `<name>`, if this is not an existing interface, Fuchas
 will trigger a BSOD with error `No such interface: ` appended by `<name>`
+`--safe-mode`: Enable [Safe Mode](https://github.com/zenith391/Fuchas/wiki/Safe-Mode)
