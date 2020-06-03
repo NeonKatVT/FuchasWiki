@@ -3,6 +3,8 @@
 ## Arguments
 To change the configuration, Fuchas take optional arguments from the bootloader/BIOS using `...` on OEFI2.1 or the `os_arguments` global on Conventional Booting.
 
+The arguments must be split by space into a table before being passed to the OS.
+
 Arguments list:
 
 Name | Description
