@@ -4,7 +4,9 @@
 ## Advantages
 Using the multitask aspect (with tasks/processes) and the drivers orientation. You can develop easily multitasked applications.
 
-And for the end user, he benefits of the freedom to install any interfaces he wants, to easily install/desinstall programs. And to use pipboys in Fushell to manage packages and install new applications easily.
+Fuchas is also a great OS for devs, being that it includes many tools: OpenOS compatibility, VELX and CPIO reader and writer, built-in editor (and with OpenOS compatibility, you can even use ShEdit !)
+
+And for the end user, he benefits of the freedom to install any interfaces he wants, to easily install/desinstall programs. And to use apm in Fushell to manage packages and install new applications easily.
 
 ## Comparisons
 In term of startup speed, there isn't better for what all of Fuchas is capable. Multitasking usable on slow machines. And fast interfaces! Say goodbye to the slowness, and enter Fuchas!
@@ -13,6 +15,6 @@ In term of startup speed, there isn't better for what all of Fuchas is capable. 
 
 It is also an OS containing a lot of libraries inside it for developer usage. For example, it contains liburf, a reader + writer of uncompressed URF archives
 
-**Note:** Using Lua 5.2 is a security fault as bit operations depends on "bit32" library which can be changed by a program and be used in some part of the OS to make a privilege ascension (get all permissions). Being that the SHA3 module require Lua 5.3, Lua 5.2 also doesn't allow to login (or create) an account protected by password.
+**Note:** Using Lua 5.2 is a security fault as being that the SHA3 module require Lua 5.3, Lua 5.2 also doesn't allow to login (or create) an account protected by password. Which means you have 0 permissions on Lua 5.2
 
 But still, even with Lua 5.2, Fuchas is more secure than most OC OSes.
