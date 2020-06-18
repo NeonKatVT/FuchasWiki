@@ -4,7 +4,7 @@
 ## Advantages
 Using the multitask aspect (with tasks/processes) and the drivers orientation. You can develop easily multitasked applications.
 
-Fuchas is also a great OS for devs, being that it includes many tools: OpenOS compatibility, VELX and CPIO reader and writer, built-in editor (and with OpenOS compatibility, you can even use ShEdit !)
+Fuchas is also a great OS for devs, being that it includes many tools: OpenOS compatibility, VELX and CPIO reader and writer, built-in editor (and with OpenOS compatibility, you can even use ShEdit !) and the driver system already supports upcoming hardware GPU buffers, drivers and even unmanaged filesystems support.
 
 And for the end user, he benefits of the freedom to install any interfaces he wants, to easily install/desinstall programs. And to use apm in Fushell to manage packages and install new applications easily.
 
