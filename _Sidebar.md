@@ -3,6 +3,7 @@
   * [User OEFI Support](https://github.com/zenith391/Fuchas/wiki/OEFI-Support)
   * [Boot Arguments](https://github.com/zenith391/Fuchas/wiki/OS-Boot-Arguments)
 * [Hardware Abstraction Layer](https://github.com/zenith391/Fuchas/wiki/HAL)
+* [Security](https://github.com/zenith391/Fuchas/wiki/Security)
 * Libraries
   * [tasks](https://github.com/zenith391/Fuchas/wiki/Tasks-Library)
   * [shell](https://github.com/zenith391/Fuchas/wiki/Shell-Library)
