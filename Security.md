@@ -8,7 +8,9 @@ That encryption of the private key is stored in `account.lon` too (the goal is t
 
 Next, the `permissions.lon` file is created (it contains all permissions), and signed with administrator's private key, the signature will be stored in the `account.lon` file too.
 
-If an hacker deleted every user's `permissions.lon`, they would in fact be able to create a new adminstrator account, however this case isn't handled as they would literally have the same access to files they had before creating an admin account because if they deleted admin's permissions.lon, they already had access to all of Fuchas's files.
+And then, finally, an administrator certificate is given.
+
+If an hacker deleted every user's `permissions.lon`, they would in fact be able to create a new administrator account, however this case isn't handled as they would literally have the same access to files they had before creating an admin account because if they deleted admin's `permissions.lon`, they already had access to all of Fuchas's files.
 
 ### Administrator certificates
 They act as a proof. *TODO*
