@@ -1,5 +1,7 @@
 ## Disk Encryption
-TODO
+Even with that fancy UAC, files on the disk drive aren't protected and must be
+encrypted as simply someone running OpenOS has access to all files without disk encryption. *TODO*
+*Maybe:* Uses AES-256 (using the SHA3-256 hash of a "disk" password) to encrypt and decrypt the drive.
 
 ## Administrators
 If there is no account with a `permissions.lon` file (usually happen after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES-256.
