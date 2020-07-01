@@ -2,7 +2,7 @@
 TODO
 
 ## Administrators
-If there is no account with a `permissions.lon` file (usually just after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES.
+If there is no account with a `permissions.lon` file (happen after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES.
 The key of the AES encryption is the SHA3-512 hash of the password, prepended by its salt and then appeneded by the string 'fuchas' in ASCII.
 That encryption of the private key is stored in `account.lon` too (the goal is to make the password required to sign permission files).
 
