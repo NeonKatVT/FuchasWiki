@@ -2,15 +2,16 @@
 TODO
 
 ## Administrators
-If there is no account with a `permissions.lon` file (happen after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES.
+If there is no account with a `permissions.lon` file (usually happen after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES.
 The key of the AES encryption is the SHA3-512 hash of the password, prepended by its salt and then appeneded by the string 'fuchas' in ASCII.
 That encryption of the private key is stored in `account.lon` too (the goal is to make the password required to sign permission files).
 
 Next, the `permissions.lon` file is created (it contains all permissions), and signed with administrator's private key, the signature will be stored in the `account.lon` file too.
 
-### Administrator certificates
-They act as a proof 
+If an hacker deleted every user's `permissions.lon`, they would in fact be able to create a new adminstrator account, however this case isn't handled as they would literally have the same access to files they had before creating an admin account because if they deleted admin's permissions.lon, they already had access to all of Fuchas's files.
 
+### Administrator certificates
+They act as a proof. *TODO*
 
 ## `permissions.lon`
 **Prior to Fuchas 0.6.2** (outdated), that was just pure bad design, security only relied on filesystem attributes and the file was stored in `A:/Fuchas/permissions.lua`, and mostly caused by the Dunning-Kruger effect.
