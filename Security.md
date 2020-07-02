@@ -12,10 +12,17 @@ Next, the `permissions.lon` file is created (it contains all permissions), and s
 
 And then, finally, an administrator certificate is given.
 
-If an hacker deleted every user's `permissions.lon`, they would in fact be able to create a new administrator account, however this case isn't handled as they would literally have the same access to files they had before creating an admin account because if they deleted admin's `permissions.lon`, they already had access to all of Fuchas's files.
+*Out of scope:* If an hacker deleted every user's `permissions.lon`, they would in fact be able to create a new administrator account, however this case isn't handled as they would literally have the same access to files they had before creating an admin account because if they deleted admin's `permissions.lon`, they already had access to all of Fuchas's files.
 
 ### Administrator certificates
 They act as a proof the user is an administrator. *TODO*
+
+A root authority (in `A:/Fuchas/RootAuthorities/`) must sign the certificate.
+Admins can also cross-sign, so any admin can sign the certificate of another admin.
+
+This allow to generate a signing key pair at install, but to only store the public key on the HDD, and then the admin can sign new admins.
+
+*Out of scope:* If an hacker has an HDD, it can add a root authority to make any user admin, however that case isn't prevented (and can't be prevented) on an unencrypted disk, this isn't a problem for the same reason as said in the above chapter.
 
 
 ## `permissions.lon`
