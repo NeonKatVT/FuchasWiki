@@ -1,7 +1,7 @@
 **Notice: AES might be replaced with [ICE](http://www.darkside.com.au/ice/).**
 
 ## `permissions.lon`
-**Prior to Fuchas 0.6.2** (outdated), that was just pure bad design, security only relied on filesystem attributes and the file was stored in `A:/Fuchas/permissions.lua`, that self-confidence about security was surely caused by the Dunning-Kruger effect... xD
+**Prior to Fuchas 0.6.2** (outdated), that was just pure bad design, security only relied on filesystem attributes and the file was stored in `A:/Fuchas/permissions.lua`, oddly enough, this had the same security as the new system without disk encryption.
 
 In Fuchas 0.6.2 and later, the `permissions.lon` file is stored in each user's directory, it is a plain text file but the signature present in user's `account.lon` will be checked with each administrators's public signature key using ECDSA, if at least one matches, it's a login, otherwise it fails and revokes all user's permissions.
 
