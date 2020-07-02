@@ -1,9 +1,9 @@
 **Notice: AES might be replaced with [ICE](http://www.darkside.com.au/ice/).**
 
-## Disk Encryption
-Even with that fancy UAC, files on the disk drive aren't protected and must be
-encrypted as simply someone running OpenOS has access to all files without disk encryption. *TODO*
-*Maybe:* Uses AES-256 (using the SHA3-256 hash of a "disk" password) to encrypt and decrypt the drive.
+## `permissions.lon`
+**Prior to Fuchas 0.6.2** (outdated), that was just pure bad design, security only relied on filesystem attributes and the file was stored in `A:/Fuchas/permissions.lua`, that self-confidence about security was surely caused by the Dunning-Kruger effect... xD
+
+In Fuchas 0.6.2 and later, the `permissions.lon` file is stored in each user's directory, it is a plain text file but the signature present in user's `account.lon` will be checked with each administrators's public signature key using ECDSA, if at least one matches, it's a login, otherwise it fails and revokes all user's permissions.
 
 ## Administrators
 If there is no account with a `permissions.lon` file (usually happen after install), then the first non-Shared account is named administrator, and is given an administrator certificate, a key pair (for ECDSA) is generated, the public key is stored in `account.lon` and the private key is encrypted using AES-256.
@@ -26,10 +26,9 @@ This allow to generate a signing key pair at install, but to only store the publ
 
 *Out of scope security:* If an hacker has an HDD, it can add a root authority to make any user admin, however that case isn't prevented (and can't be prevented) on an unencrypted disk, this isn't a problem for the same reason as said in the above chapter.
 
-
-## `permissions.lon`
-**Prior to Fuchas 0.6.2** (outdated), that was just pure bad design, security only relied on filesystem attributes and the file was stored in `A:/Fuchas/permissions.lua`, that self-confidence about security was surely caused by the Dunning-Kruger effect... xD
-
-In Fuchas 0.6.2 and later, the `permissions.lon` file is stored in each user's directory, it is a plain text file but the signature present in user's `account.lon` will be checked with each administrators's public signature key using ECDSA, if at least one matches, it's a login, otherwise it fails and revokes all user's permissions.
+## Disk Encryption
+Even with that fancy UAC, files on the disk drive aren't protected and must be
+encrypted as simply someone running OpenOS has access to all files without disk encryption. *TODO*
+*Maybe:* Uses AES-256 (using the SHA3-256 hash of a "disk" password) to encrypt and decrypt the drive.
 
 
