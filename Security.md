@@ -29,6 +29,6 @@ This allow to generate a signing key pair at install, but to only store the publ
 ## Disk Encryption
 Even with that fancy UAC, files on the disk drive aren't protected and must be
 encrypted as simply someone running OpenOS has access to all files without disk encryption. *TODO*
-*Maybe:* Uses AES-256 (using the SHA3-256 hash of a "disk" password) to encrypt and decrypt the drive.
+*Maybe:* Uses ICE with the SHA3-256 hash of a "disk" password as key to encrypt and decrypt the drive.
 
 
