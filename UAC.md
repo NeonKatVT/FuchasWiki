@@ -6,8 +6,10 @@ User IDs are allocated in increasing order starting by 1. However there are spec
 ## Attributes
 Attributes are 32-bit integer, distributed like so:
 
+```
 1          13  17  21         32
 GiiiiiiiiiiiiUUUUOOOO00000000000
+```
 
 `G` bit is set when the following ID is a group id, and is reset when it is a user ID.
 `i` is the owner ID.
