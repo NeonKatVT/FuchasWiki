@@ -4,6 +4,7 @@
   * [Boot Arguments](https://github.com/zenith391/Fuchas/wiki/OS-Boot-Arguments)
 * [Hardware Abstraction Layer](https://github.com/zenith391/Fuchas/wiki/HAL)
 * [Security](https://github.com/zenith391/Fuchas/wiki/Security)
+* [UAC](https://github.com/zenith391/Fuchas/wiki/UAC)
 * Libraries
   * [tasks](https://github.com/zenith391/Fuchas/wiki/Tasks-Library)
   * [shell](https://github.com/zenith391/Fuchas/wiki/Shell-Library)
