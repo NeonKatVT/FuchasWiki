@@ -4,7 +4,7 @@ User IDs are allocated in increasing order starting by 1. However there are spec
 - 1000 for shared acccount
 
 ## Attributes
-Attributes are 32-bit integer, distributed like so:
+Attributes are distributed in a 32-bit big endian integer like so:
 
 ```
 1          13  17  21         32
