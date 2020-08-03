@@ -18,3 +18,16 @@ GiiiiiiiiiiiiUUUUOOOO00000000000
 `U` are the owner permissions.
 
 `O` are the permissions of non-owners.
+
+## `.dir`
+`.dir` files are present in each directory that atleast have one attribute set (user ID, custom perms, etc.)
+
+It contains the attributes of all the files and of the directory itself.
+
+The search for this file is recursive, so here's how to get the attribute for a file named `A:/Fuchas/Libraries/thingamabob.lua`
+
+- `A:/Fuchas/Libaries/.dir` : no .dir is found
+- `A:/Fuchas/.dir` : no .dir is found
+- `A:/.dir` : the .dir is found, it contains no file attribute, so the directory attribute is returned.
+
+So this mean that setting the attributes of a directory implicitly recursivelies sets the permissions of all of its files and subdirectories unless they have custom attributes.
