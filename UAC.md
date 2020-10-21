@@ -31,3 +31,14 @@ The search for this file is recursive, so here's how to get the attribute for a 
 - `A:/.dir` : the .dir is found, it contains no file attribute, so the directory attribute is returned.
 
 So this mean that setting the attributes of a directory implicitly recursively sets the permissions of all of its files and subdirectories unless they have custom attributes.
+
+## Disk Encryption
+
+Here are the files that cannot be encrypted and are thus vulnerable (unless BIOS/bootloader is compatible too):
+- `Fuchas/Kernel/boot.lua`
+- `Fuchas/Libraries/iced.lua` (the disk encryption library)
+
+Both of those files get their checksum calculated and stored in `checksums.txt` (encrypted like all other files), then at every boot, the checksum of the vulnerable files is calculated in `Fuchas/bootmgr.lua` (which is encrypted) and compared to the one in `checksums.txt`. If they are different or if `checksums.txt` doesn't exists (if it has been deleted), Fuchas will show a big disclaimer saying "SECURITY BREACH! BOOT FILES HAS BEEN TAMPERED!", doing the following:
+
+If the computer has an internet card, it proceed to re-download the files from GitHub without asking.  
+Otherwise the user have two choice: continue using the OS at his own risk or exit the system (to maybe find a way to re-install Fuchas).
