@@ -8,7 +8,7 @@ Attributes are distributed in a 32-bit big endian integer like so:
 
 ```
 1          13  17  21         32
-GiiiiiiiiiiiiUUUUUOOOOO0000000000
+GiiiiiiiiiiiiUUUUUUOOOOOO000000000
 ```
 
 `G` bit is set when the following ID is a group id, and is reset when it is a user ID.
@@ -19,9 +19,9 @@ GiiiiiiiiiiiiUUUUUOOOOO0000000000
 
 `O` are the permissions of non-owners.
 
-Permissions are in order: Read, Write, Delete, Move, Append
+Permissions are in order: Read, Write, Delete, Move, Append, Execute
 
-*Note*: If a user has read and write permissions on a file it can append it, and with delete permission too it can move it. That is because move and append are meant as finer permissions to use when you don't want to give whole permissions (like delete, read or write).
+*Note*: If a user has read on a file, it can execute it, with also write permission, it can append it, and with delete permission too it can move it. That is because move, append and execute are meant as finer permissions to use when you don't want to give whole permissions (like delete, read or write).
 
 ## `.dir`
 `.dir` files are used on managed filesystems and filesystems that don't support attribute, they are used to still have an attribute support even when underlying filesystem doesn't have one. It is present in each directory that atleast have one attribute set (user ID, custom perms, etc.)
