@@ -8,9 +8,6 @@ Fuchas is also a great OS for devs, being that it includes many tools: OpenOS co
 
 And for the end user, he benefits of the freedom to install any interfaces he wants, to easily install/desinstall programs. And to use apm in Fushell to manage packages and install new applications easily.
 
-## Comparisons
-In term of startup speed, there isn't better for what all of Fuchas is capable. Multitasking usable on slow machines. And fast interfaces! Say goodbye to the slowness, and enter Fuchas!
-
 ## Miscelanous
 
 It is also an OS containing a lot of libraries inside it for developer usage. For example, it contains liburf, a reader + writer of uncompressed URF archives
