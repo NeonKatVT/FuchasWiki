@@ -1,27 +1,30 @@
 ## User IDs
-User IDs are allocated in increasing order starting by 1. However there are special user IDs:
-- 0 for administrator/root
-- 1000 for shared acccount
+User IDs are allocated ranging from 0 to 127 and group IDs are from 128 to 255. Here are the special IDs:
+- 0 always corresponds to the administrator/root user account
+- 128 always correspond to the administrator group
 
+Shared user account has been replaced by all files being owned by default by the administrator that can decide to share them (using permissions) or not
 ## Attributes
 Attributes are distributed in a 32-bit big endian integer like so:
 
 ```
-1          13  17  21         32
-GiiiiiiiiiiiiUUUUUUOOOOOO000000000
+1       8      16
+GiiiiiiiUUUUOOOO
 ```
 
-`G` bit is set when the following ID is a group id, and is reset when it is a user ID.
+`G` bit is set when the following ID is a group id, and is not set when it is a user ID (1 bit).
 
-`i` is the owner ID.
+`i` is the owner ID (7 bits).
 
-`U` are the owner permissions.
+`U` are the owner permissions (4 bits).
 
-`O` are the permissions of non-owners.
+`O` are the permissions of non-owners (4 bits).
 
-Permissions are in order: Read, Write, Delete, Move, Append, Execute
+= 16 bits total
 
-*Note*: If a user has read on a file, it can execute it, with also write permission, it can append it, and with delete permission too it can move it. That is because move, append and execute are meant as finer permissions to use when you don't want to give whole permissions (like delete, read or write).
+Permissions are in order: Read, Write, Append, Execute
+
+*Note*: If a user has read on a file, it can execute it, with also write permission, it can append it. That is because append and execute are meant as finer permissions to use when you don't want to give whole permissions (like read or write).
 
 ## `.dir`
 `.dir` files are used on managed filesystems and filesystems that don't support attribute, they are used to still have an attribute support even when underlying filesystem doesn't have one. It is present in each directory that atleast have one attribute set (user ID, custom perms, etc.)
