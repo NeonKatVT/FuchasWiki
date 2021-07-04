@@ -12,6 +12,3 @@ For `os.remove`/`os.rename` use filesystem API.
 For `os.execute` use `io.popen`.
 ### String / Unicode support
 Fuchas offers new methods: `split`, `toCharArray`, `startsWith` and `endsWith`.
-
-The existing methods in OpenOS are now unicode-compliant without need of `unicode` library.
-Of course for programs NOT WANTING unicode support (if manipulating bytes, for example) this feature is toggleable with `setUnicodeSupport(bool)`
