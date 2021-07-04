@@ -3,7 +3,7 @@
 Unless you have permission (`critical.component.get`), you cannot have direct access to components,
 you MUST use drivers.
 
-While this is very limiting this allow for a very very great security.
+While this is very limiting this allow for some security.
 
 ## Libraries
 ### OS
